@@ -2,7 +2,7 @@
 
 
 
-### `example_marcha` 
+## `example_marcha` 
 Contiene 17 archivos de caminata, para un total de **6.3 Minutos**. Para cargar los datos se debe ejecutar el siguiente comando:
 ```python
 from ciervo.io import example_marcha
@@ -18,7 +18,7 @@ data es un una lista que contiene dataframes con las siguientes columnas:
 * `Angle`: Angulo de la rodilla en grados
 
 
-### `example_marcha_larga`
+## `example_marcha_larga`
 Contiene 3 archivos de caminata, para un total de **40.4 minutos**. Para cargar los datos se debe ejecutar el siguiente comando:
 ```python
 from ciervo.io import example_marcha_larga
