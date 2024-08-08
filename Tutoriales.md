@@ -1,8 +1,9 @@
-# Datos
+# Carga de Datos de
 
+En esta sección se describen los datos de ejemplo que se encuentran disponibles en la librería. Los datos de ejemplo son señales EMG y de aceleración de una persona caminando. Todas señales se encuentran sampleadas a 250 Hz.
 
-
-## `example_marcha` 
+## Marcha
+### `example_marcha` 
 Contiene 17 archivos de caminata, para un total de **6.3 Minutos**. Para cargar los datos se debe ejecutar el siguiente comando:
 ```python
 from ciervo.io import example_marcha
@@ -17,8 +18,10 @@ data es un una lista que contiene dataframes con las siguientes columnas:
 * `AductorLargo`: Señal EMG del musculo aductor largo
 * `Angle`: Angulo de la rodilla en grados
 
+El sensor IMU y EMG se ubico en el costado de la pierna derecha, cerca del bolsillo del pantalón. `GLMedio` no se encuentra en los datos de `example_marcha_larga`.
 
-## `example_marcha_larga`
+
+### `example_marcha_larga`
 Contiene 3 archivos de caminata, para un total de **40.4 minutos**. Para cargar los datos se debe ejecutar el siguiente comando:
 ```python
 from ciervo.io import example_marcha_larga
@@ -38,11 +41,7 @@ data es un una lista que contiene dataframes con las siguientes columnas:
 * `Gyro Y`: Velocidad angular en el eje Y
 * `Gyro Z`: Velocidad angular en el eje Z
 
-A diferencia de `example_marcha`, `example_marcha_larga` contiene señales de aceleración y velocidad angular. El sensor se ubico en el costado de la pierna derecha, cerca del bolsillo del pantalón. `GLMedio` no se encuentra en los datos de `example_marcha_larga`.
-
-
-Todas señales se encuentran sampleadas a 250 Hz.
-
+El sensor IMU y EMG se ubico en el costado de la pierna derecha, cerca del bolsillo del pantalón. `GLMedio` no se encuentra en los datos de `example_marcha_larga`.
 
 
 # Añadir labels a los datos
